@@ -29,8 +29,8 @@ BLOCKS = {"p", "div", "ul", "ol", "li", "h2", "h3", "h4", "h5", "table", "tr", "
 
 
 def norm(s: str) -> str:
-    s = s.replace("\xa0", " ")
-    s = re.sub(r"[ \t]+", " ", s)
+    s = s.replace("\xa0", " ").replace("\r", "")
+    s = re.sub(r"[ \t\f\v]+", " ", s)
     s = re.sub(r" *\n *", "\n", s)
     s = re.sub(r"\n{3,}", "\n\n", s)
     return s.strip()
@@ -42,7 +42,7 @@ def to_text(node) -> str:
 
     def walk(n):
         if isinstance(n, NavigableString):
-            out.append(str(n).replace("\n", " "))
+            out.append(re.sub(r"[\r\n]+", " ", str(n)))
             return
         if not isinstance(n, Tag):
             return
@@ -73,7 +73,12 @@ def scrape() -> dict:
     r = requests.get(
         URL,
         timeout=30,
-        headers={"User-Agent": "zeres-faq-log (+https://github.com/GrasshopperNL/zeres-faq-log)"},
+        headers={
+            # Standaard bot opmaak; zonder "Mozilla/5.0 (compatible; ...)" geeft de site HTTP 406.
+            "User-Agent": "Mozilla/5.0 (compatible; zeres-faq-log/1.0; "
+                          "+https://github.com/GrasshopperNL/zeres-faq-log)",
+            "Accept": "text/html",
+        },
     )
     r.raise_for_status()
     r.encoding = "utf-8"
