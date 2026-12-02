@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeres FAQ wijzigingslog</title>
+<style>
+  :root {
+    --bg: #f6f7f4; --card: #ffffff; --ink: #1d2420; --muted: #66706a; --line: #e3e6e1;
+    --accent: #1f7a4d; --accent-soft: #e5f3eb;
+    --ins: #d9f2e2; --ins-ink: #145c36; --del: #fbe1e1; --del-ink: #8f1f1f;
+    --warn: #fff3d6; --warn-ink: #7a5a00; --blue: #e3edfb; --blue-ink: #1f4f8f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121614; --card: #1b201d; --ink: #e6ebe7; --muted: #9aa49e; --line: #2c332f;
+      --accent: #4cc48a; --accent-soft: #1c3328;
+      --ins: #173a26; --ins-ink: #9fe3bb; --del: #3d1d1d; --del-ink: #f2a8a8;
+      --warn: #3a3015; --warn-ink: #f0d58a; --blue: #1b2a40; --blue-ink: #a9c6f0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 40px 0 16px; }
+  header h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); }
+  header a { color: var(--accent); }
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 8px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 140px; }
+  .stat b { display: block; font-size: 1.3rem; }
+  .stat span { color: var(--muted); font-size: .85rem; }
+  nav.tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); margin: 18px 0 20px; }
+  nav.tabs button { background: none; border: 0; padding: 10px 14px; font: inherit; color: var(--muted);
+    cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  nav.tabs button.active { color: var(--ink); border-color: var(--accent); font-weight: 600; }
+  .toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+  .toolbar input, .toolbar select { font: inherit; padding: 8px 12px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .toolbar input { flex: 1; min-width: 200px; }
+  .day { margin-bottom: 28px; }
+  .day h2 { font-size: 1.05rem; margin: 0 0 10px; display: flex; align-items: baseline; gap: 10px; }
+  .day h2 small { color: var(--muted); font-weight: 400; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+  .card .meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .82rem; color: var(--muted); margin-bottom: 6px; }
+  .badge { font-size: .75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+  .b-added { background: var(--ins); color: var(--ins-ink); }
+  .b-removed { background: var(--del); color: var(--del-ink); }
+  .b-changed { background: var(--warn); color: var(--warn-ink); }
+  .b-other { background: var(--blue); color: var(--blue-ink); }
+  .card h3 { margin: 0 0 6px; font-size: 1rem; }
+  .text { white-space: pre-wrap; font-size: .95rem; }
+  .text.removed { text-decoration: line-through; color: var(--muted); }
+  ins { background: var(--ins); color: var(--ins-ink); text-decoration: none; border-radius: 3px; padding: 0 1px; }
+  del { background: var(--del); color: var(--del-ink); border-radius: 3px; padding: 0 1px; }
+  details.collapse > summary { cursor: pointer; color: var(--accent); font-size: .85rem; margin-top: 6px; }
+  .baseline { color: var(--muted); font-style: italic; }
+  .group-title { font-size: 1.1rem; margin: 26px 0 10px; }
+  details.faq { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; }
+  details.faq > summary { padding: 12px 16px; cursor: pointer; font-weight: 600; }
+  details.faq > div { padding: 0 16px 14px; }
+  .empty { color: var(--muted); padding: 30px 0; text-align: center; }
+  footer { color: var(--muted); font-size: .85rem; padding: 30px 0 50px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Zeres FAQ wijzigingslog</h1>
+    <p>Dagelijks automatisch bijgehouden overzicht van wijzigingen in de
+      <a href="https://www.zeres.nl/faq/" target="_blank" rel="noopener">FAQ van Zeres</a>.</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <nav class="tabs">
+    <button data-tab="log" class="active">Wijzigingen</button>
+    <button data-tab="faq">Huidige FAQ</button>
+  </nav>
+
+  <section id="tab-log">
+    <div class="toolbar">
+      <input id="q-log" type="search" placeholder="Zoek in wijzigingen…">
+      <select id="f-type">
+        <option value="">Alle soorten</option>
+        <option value="added">Nieuwe vragen</option>
+        <option value="removed">Verwijderde vragen</option>
+        <option value="changed">Gewijzigde antwoorden</option>
+        <option value="other">Overig (hernoemd, verplaatst, secties)</option>
+      </select>
+    </div>
+    <div id="log"></div>
+  </section>
+
+  <section id="tab-faq" class="hidden">
+    <div class="toolbar"><input id="q-faq" type="search" placeholder="Zoek in de FAQ…"></div>
+    <div id="faq"></div>
+  </section>
+
+  <footer>
+    Onofficieel overzicht, niet gelieerd aan Zeres. Broncode en volledige historie:
+    <a href="https://github.com/GrasshopperNL/zeres-faq-log">GitHub</a>.
+  </footer>
+</div>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const linkify = html => html.replace(/(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+const diffHtml = ops => ops.map(([t, s]) => t === "ins" ? `<ins>${esc(s)}</ins>` : t === "del" ? `<del>${esc(s)}</del>` : esc(s)).join("");
+const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+
+const LABELS = {
+  added: ["Nieuwe vraag", "b-added"], removed: ["Vraag verwijderd", "b-removed"],
+  changed: ["Antwoord gewijzigd", "b-changed"], question_renamed: ["Vraag hernoemd", "b-other"],
+  moved: ["Verplaatst", "b-other"], group_added: ["Nieuwe sectie", "b-added"],
+  group_removed: ["Sectie verwijderd", "b-removed"], group_renamed: ["Sectie hernoemd", "b-other"],
+};
+const family = t => ["added", "removed", "changed"].includes(t) ? t : "other";
+
+// Lange ongewijzigde stukken inkorten zodat de wijziging opvalt
+function compactDiff(ops) {
+  return ops.map(([t, s], i) => {
+    if (t !== "eq" || s.length < 400) return [t, s];
+    const head = i === 0 ? "" : s.slice(0, 160), tail = i === ops.length - 1 ? "" : s.slice(-160);
+    return ["eq", head + (head || tail ? " … " : "…") + tail];
+  });
+}
+
+function card(c) {
+  const [label, cls] = LABELS[c.type] || [c.type, "b-other"];
+  const grp = c.group ? `<span>${esc(c.group)}</span>` : "";
+  let body = "";
+  switch (c.type) {
+    case "added":
+      body = `<h3>${esc(c.q)}</h3><div class="text">${linkify(esc(c.a))}</div>`; break;
+    case "removed":
+      body = `<h3>${esc(c.q)}</h3><details class="collapse"><summary>Oud antwoord tonen</summary><div class="text removed">${esc(c.a)}</div></details>`; break;
+    case "changed":
+      body = `<h3>${esc(c.q)}</h3><div class="text">${diffHtml(compactDiff(c.diff))}</div>
+        <details class="collapse"><summary>Volledige tekst met markeringen</summary><div class="text">${diffHtml(c.diff)}</div></details>`; break;
+    case "question_renamed":
+      body = `<h3>${diffHtml(c.q_diff)}</h3>` + (c.diff ? `<div class="text">${diffHtml(compactDiff(c.diff))}</div>` : `<div class="baseline">Antwoord ongewijzigd.</div>`); break;
+    case "moved":
+      body = `<h3>${esc(c.q)}</h3><div>Van <del>${esc(c.old)}</del> naar <ins>${esc(c.new)}</ins></div>`; break;
+    case "group_renamed":
+      body = `<h3>${diffHtml(c.diff)}</h3>`; break;
+    default:
+      body = `<h3>${esc(c.title)}</h3>`;
+  }
+  return `<div class="card"><div class="meta"><span class="badge ${cls}">${label}</span>${grp}</div>${body}</div>`;
+}
+
+let LOG = { entries: [] }, FAQ = { groups: [] };
+
+function renderLog() {
+  const q = document.getElementById("q-log").value.toLowerCase().trim();
+  const ft = document.getElementById("f-type").value;
+  const html = LOG.entries.map(e => {
+    if (e.baseline) {
+      if (q || ft) return "";
+      return `<div class="day"><h2>${fmtDate(e.date)}</h2><div class="card baseline">${esc(e.summary)}</div></div>`;
+    }
+    const items = e.changes.filter(c => (!ft || family(c.type) === ft) && (!q || JSON.stringify(c).toLowerCase().includes(q)));
+    if (!items.length) return "";
+    return `<div class="day"><h2>${fmtDate(e.date)} <small>${items.length} wijziging${items.length === 1 ? "" : "en"}</small></h2>${items.map(card).join("")}</div>`;
+  }).join("");
+  document.getElementById("log").innerHTML = html || `<div class="empty">Geen wijzigingen gevonden.</div>`;
+}
+
+function renderFaq() {
+  const q = document.getElementById("q-faq").value.toLowerCase().trim();
+  const html = FAQ.groups.map(g => {
+    const items = g.items.filter(it => !q || (it.q + " " + it.a).toLowerCase().includes(q));
+    if (!items.length) return "";
+    return `<h2 class="group-title">${esc(g.title)}</h2>` + items.map(it =>
+      `<details class="faq"${q ? " open" : ""}><summary>${esc(it.q)}</summary><div class="text">${linkify(esc(it.a))}</div></details>`).join("");
+  }).join("");
+  document.getElementById("faq").innerHTML = html || `<div class="empty">Niets gevonden.</div>`;
+}
+
+function renderStats() {
+  const real = LOG.entries.filter(e => !e.baseline);
+  const nQ = FAQ.groups.reduce((n, g) => n + g.items.length, 0);
+  const last = real[0] ? fmtDate(real[0].date) : "nog geen";
+  document.getElementById("stats").innerHTML = [
+    [LOG.last_checked || "", "laatst gecontroleerd"],
+    [last, "laatste wijziging"],
+    [real.length, "dagen met wijzigingen"],
+    [nQ, "vragen nu online"],
+  ].map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${l}</span></div>`).join("");
+}
+
+document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("nav.tabs button").forEach(x => x.classList.toggle("active", x === b));
+  document.getElementById("tab-log").classList.toggle("hidden", b.dataset.tab !== "log");
+  document.getElementById("tab-faq").classList.toggle("hidden", b.dataset.tab !== "faq");
+}));
+document.getElementById("q-log").addEventListener("input", renderLog);
+document.getElementById("f-type").addEventListener("change", renderLog);
+document.getElementById("q-faq").addEventListener("input", renderFaq);
+
+Promise.all([
+  fetch("data/changes.json", { cache: "no-store" }).then(r => r.json()),
+  fetch("data/faq.json", { cache: "no-store" }).then(r => r.json()),
+]).then(([log, faq]) => { LOG = log; FAQ = faq; renderStats(); renderLog(); renderFaq(); })
+  .catch(() => { document.getElementById("log").innerHTML = `<div class="empty">Nog geen gegevens. De eerste controle draait binnenkort.</div>`; });
+</script>
+</body>
+</html>
