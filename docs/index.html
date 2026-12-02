@@ -3,208 +3,220 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zeres FAQ wijzigingslog</title>
+<title>Logboek Zeres FAQ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,800;1,6..72,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #f6f7f4; --card: #ffffff; --ink: #1d2420; --muted: #66706a; --line: #e3e6e1;
-    --accent: #1f7a4d; --accent-soft: #e5f3eb;
-    --ins: #d9f2e2; --ins-ink: #145c36; --del: #fbe1e1; --del-ink: #8f1f1f;
-    --warn: #fff3d6; --warn-ink: #7a5a00; --blue: #e3edfb; --blue-ink: #1f4f8f;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #121614; --card: #1b201d; --ink: #e6ebe7; --muted: #9aa49e; --line: #2c332f;
-      --accent: #4cc48a; --accent-soft: #1c3328;
-      --ins: #173a26; --ins-ink: #9fe3bb; --del: #3d1d1d; --del-ink: #f2a8a8;
-      --warn: #3a3015; --warn-ink: #f0d58a; --blue: #1b2a40; --blue-ink: #a9c6f0;
-    }
+    --paper: #f3efe6; --ink: #161412; --soft: #6b645a; --rule: #161412; --hair: #cfc7b8;
+    --mark: #ffe066; --gone: #a3311f; --serif: "Newsreader", Georgia, serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 40px 0 16px; }
-  header h1 { margin: 0 0 6px; font-size: 1.9rem; letter-spacing: -0.01em; }
-  header p { margin: 0; color: var(--muted); }
-  header a { color: var(--accent); }
-  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 8px; }
-  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 140px; }
-  .stat b { display: block; font-size: 1.3rem; }
-  .stat span { color: var(--muted); font-size: .85rem; }
-  nav.tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); margin: 18px 0 20px; }
-  nav.tabs button { background: none; border: 0; padding: 10px 14px; font: inherit; color: var(--muted);
-    cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-  nav.tabs button.active { color: var(--ink); border-color: var(--accent); font-weight: 600; }
-  .toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
-  .toolbar input, .toolbar select { font: inherit; padding: 8px 12px; border-radius: 8px;
-    border: 1px solid var(--line); background: var(--card); color: var(--ink); }
-  .toolbar input { flex: 1; min-width: 200px; }
-  .day { margin-bottom: 28px; }
-  .day h2 { font-size: 1.05rem; margin: 0 0 10px; display: flex; align-items: baseline; gap: 10px; }
-  .day h2 small { color: var(--muted); font-weight: 400; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
-  .card .meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .82rem; color: var(--muted); margin-bottom: 6px; }
-  .badge { font-size: .75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
-  .b-added { background: var(--ins); color: var(--ins-ink); }
-  .b-removed { background: var(--del); color: var(--del-ink); }
-  .b-changed { background: var(--warn); color: var(--warn-ink); }
-  .b-other { background: var(--blue); color: var(--blue-ink); }
-  .card h3 { margin: 0 0 6px; font-size: 1rem; }
-  .text { white-space: pre-wrap; font-size: .95rem; }
-  .text.removed { text-decoration: line-through; color: var(--muted); }
-  ins { background: var(--ins); color: var(--ins-ink); text-decoration: none; border-radius: 3px; padding: 0 1px; }
-  del { background: var(--del); color: var(--del-ink); border-radius: 3px; padding: 0 1px; }
-  details.collapse > summary { cursor: pointer; color: var(--accent); font-size: .85rem; margin-top: 6px; }
-  .baseline { color: var(--muted); font-style: italic; }
-  .group-title { font-size: 1.1rem; margin: 26px 0 10px; }
-  details.faq { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 8px; }
-  details.faq > summary { padding: 12px 16px; cursor: pointer; font-weight: 600; }
-  details.faq > div { padding: 0 16px 14px; }
-  .empty { color: var(--muted); padding: 30px 0; text-align: center; }
-  footer { color: var(--muted); font-size: .85rem; padding: 30px 0 50px; }
+  html { background: var(--paper); }
+  body { margin: 0; color: var(--ink); font: 18px/1.6 var(--serif); }
+  a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .page { max-width: 1040px; margin: 0 auto; padding: 0 28px 60px; }
+
+  /* Kop */
+  .mast { border-bottom: 4px double var(--rule); padding: 34px 0 14px; display: grid;
+    grid-template-columns: 1fr auto; align-items: end; gap: 20px; }
+  .mast .kicker { font: 600 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--soft); }
+  .mast h1 { margin: 8px 0 0; font-weight: 800; font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: .95; letter-spacing: -0.02em; }
+  .mast h1 em { font-weight: 400; }
+  .mast .src { font: 12px/1.6 var(--mono); text-align: right; color: var(--soft); }
+  .ticker { display: flex; flex-wrap: wrap; gap: 0 28px; border-bottom: 1px solid var(--rule);
+    padding: 9px 0; font: 12.5px/1.5 var(--mono); }
+  .ticker b { font-weight: 600; }
+
+  /* Navigatie */
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; padding: 22px 0 8px; }
+  .bar .tab { font: 600 13px var(--mono); letter-spacing: .08em; text-transform: uppercase;
+    background: none; border: 0; padding: 0 0 3px; color: var(--soft); cursor: pointer; border-bottom: 2px solid transparent; }
+  .bar .tab.on { color: var(--ink); border-color: var(--ink); }
+  .bar .spacer { flex: 1; }
+  .bar input, .bar select { font: 13px var(--mono); color: var(--ink); background: transparent;
+    border: 0; border-bottom: 1px solid var(--rule); padding: 5px 2px; border-radius: 0; outline: none; }
+  .bar input { width: 220px; }
+  .bar input:focus, .bar select:focus { border-bottom-width: 2px; }
+
+  /* Logboek */
+  .entry { display: grid; grid-template-columns: 170px 1fr; gap: 0 32px; border-top: 1px solid var(--rule); padding: 22px 0 6px; }
+  .entry:first-child { border-top: 0; }
+  .when { font: 12.5px/1.5 var(--mono); position: sticky; top: 16px; align-self: start; }
+  .when .d { font-weight: 600; font-size: 15px; display: block; }
+  .when .n { color: var(--soft); }
+  .item { padding: 0 0 18px; margin-bottom: 18px; border-bottom: 1px solid var(--hair); }
+  .item:last-child { border-bottom: 0; margin-bottom: 0; }
+  .tag { font: 600 11.5px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+  .tag i { font-style: normal; display: inline-block; width: 1.3em; }
+  .tag.gone { color: var(--gone); }
+  .sect { font: italic 15px var(--serif); color: var(--soft); margin-left: 10px; }
+  .item h3 { font-size: 1.3rem; line-height: 1.3; margin: 6px 0 8px; font-weight: 600; }
+  .body { white-space: pre-wrap; }
+  .body.old { color: var(--soft); text-decoration: line-through; text-decoration-color: var(--gone); }
+  ins { text-decoration: none; background: linear-gradient(transparent 12%, var(--mark) 12%, var(--mark) 88%, transparent 88%); }
+  del { color: var(--gone); text-decoration-thickness: 1.5px; }
+  details.more > summary { font: 12px var(--mono); color: var(--soft); cursor: pointer; margin-top: 8px; list-style: none; }
+  details.more > summary::before { content: "[+] "; }
+  details.more[open] > summary::before { content: "[−] "; }
+  .note { font-style: italic; color: var(--soft); }
+
+  /* Huidige FAQ */
+  .faq { columns: 2 380px; column-gap: 44px; column-rule: 1px solid var(--hair); padding-top: 10px; }
+  .faq section { break-inside: avoid-column; margin-bottom: 26px; }
+  .faq h2 { font: 600 12px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+    border-top: 2px solid var(--rule); padding-top: 8px; margin: 0 0 6px; }
+  .faq details { border-bottom: 1px dotted var(--hair); }
+  .faq summary { cursor: pointer; padding: 8px 0; font-weight: 600; line-height: 1.35; list-style: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq details[open] summary { text-decoration: underline; text-underline-offset: 4px; }
+  .faq .body { font-size: 16.5px; padding: 0 0 12px; }
+
+  .empty { font: 13px var(--mono); color: var(--soft); padding: 40px 0; }
+  .foot { border-top: 4px double var(--rule); margin-top: 30px; padding-top: 12px; font: 12px/1.7 var(--mono); color: var(--soft); }
   .hidden { display: none; }
+
+  @media (max-width: 720px) {
+    .mast { grid-template-columns: 1fr; } .mast .src { text-align: left; }
+    .entry { grid-template-columns: 1fr; } .when { position: static; margin-bottom: 10px; }
+    .bar .spacer { display: none; } .bar input { width: 100%; }
+  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Zeres FAQ wijzigingslog</h1>
-    <p>Dagelijks automatisch bijgehouden overzicht van wijzigingen in de
-      <a href="https://www.zeres.nl/faq/" target="_blank" rel="noopener">FAQ van Zeres</a>.</p>
-    <div class="stats" id="stats"></div>
-  </header>
-
-  <nav class="tabs">
-    <button data-tab="log" class="active">Wijzigingen</button>
-    <button data-tab="faq">Huidige FAQ</button>
-  </nav>
-
-  <section id="tab-log">
-    <div class="toolbar">
-      <input id="q-log" type="search" placeholder="Zoek in wijzigingen…">
-      <select id="f-type">
-        <option value="">Alle soorten</option>
-        <option value="added">Nieuwe vragen</option>
-        <option value="removed">Verwijderde vragen</option>
-        <option value="changed">Gewijzigde antwoorden</option>
-        <option value="other">Overig (hernoemd, verplaatst, secties)</option>
-      </select>
+<div class="page">
+  <header class="mast">
+    <div>
+      <div class="kicker">Onofficieel logboek</div>
+      <h1>Zeres FAQ, <em>bijgehouden.</em></h1>
     </div>
-    <div id="log"></div>
-  </section>
+    <div class="src">bron: <a href="https://www.zeres.nl/faq/" target="_blank" rel="noopener">zeres.nl/faq</a><br>elke ochtend gecontroleerd</div>
+  </header>
+  <div class="ticker" id="ticker"></div>
 
-  <section id="tab-faq" class="hidden">
-    <div class="toolbar"><input id="q-faq" type="search" placeholder="Zoek in de FAQ…"></div>
-    <div id="faq"></div>
-  </section>
+  <div class="bar">
+    <button class="tab on" data-tab="log">Wijzigingen</button>
+    <button class="tab" data-tab="faq">Huidige FAQ</button>
+    <span class="spacer"></span>
+    <span id="logtools">
+      <select id="f-type" aria-label="Soort wijziging">
+        <option value="">alle soorten</option>
+        <option value="added">nieuw</option>
+        <option value="removed">verwijderd</option>
+        <option value="changed">gewijzigd</option>
+        <option value="other">overig</option>
+      </select>
+    </span>
+    <input id="q" type="search" placeholder="zoeken…" aria-label="Zoeken">
+  </div>
 
-  <footer>
-    Onofficieel overzicht, niet gelieerd aan Zeres. Broncode en volledige historie:
-    <a href="https://github.com/GrasshopperNL/zeres-faq-log">GitHub</a>.
+  <main id="tab-log"></main>
+  <main id="tab-faq" class="faq hidden"></main>
+
+  <footer class="foot">
+    Niet gelieerd aan Zeres. Gegevens en volledige historie op
+    <a href="https://github.com/GrasshopperNL/zeres-faq-log">github.com/GrasshopperNL/zeres-faq-log</a>.
   </footer>
 </div>
 
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const linkify = html => html.replace(/(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+const linkify = h => h.replace(/(https?:\/\/[^\s)<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
 const diffHtml = ops => ops.map(([t, s]) => t === "ins" ? `<ins>${esc(s)}</ins>` : t === "del" ? `<del>${esc(s)}</del>` : esc(s)).join("");
-const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+const day = d => new Date(d + "T12:00:00");
+const fmtShort = d => day(d).toLocaleDateString("nl-NL", { day: "numeric", month: "short", year: "numeric" });
+const fmtWeekday = d => day(d).toLocaleDateString("nl-NL", { weekday: "long" });
 
-const LABELS = {
-  added: ["Nieuwe vraag", "b-added"], removed: ["Vraag verwijderd", "b-removed"],
-  changed: ["Antwoord gewijzigd", "b-changed"], question_renamed: ["Vraag hernoemd", "b-other"],
-  moved: ["Verplaatst", "b-other"], group_added: ["Nieuwe sectie", "b-added"],
-  group_removed: ["Sectie verwijderd", "b-removed"], group_renamed: ["Sectie hernoemd", "b-other"],
+const KIND = {
+  added: ["+", "Nieuw", ""], removed: ["−", "Verwijderd", "gone"], changed: ["~", "Gewijzigd", ""],
+  question_renamed: ["→", "Vraag hernoemd", ""], moved: ["→", "Verplaatst", ""],
+  group_added: ["+", "Nieuwe sectie", ""], group_removed: ["−", "Sectie verwijderd", "gone"], group_renamed: ["→", "Sectie hernoemd", ""],
 };
 const family = t => ["added", "removed", "changed"].includes(t) ? t : "other";
 
-// Lange ongewijzigde stukken inkorten zodat de wijziging opvalt
 function compactDiff(ops) {
   return ops.map(([t, s], i) => {
     if (t !== "eq" || s.length < 400) return [t, s];
     const head = i === 0 ? "" : s.slice(0, 160), tail = i === ops.length - 1 ? "" : s.slice(-160);
-    return ["eq", head + (head || tail ? " … " : "…") + tail];
+    return ["eq", head + " […] " + tail];
   });
 }
 
-function card(c) {
-  const [label, cls] = LABELS[c.type] || [c.type, "b-other"];
-  const grp = c.group ? `<span>${esc(c.group)}</span>` : "";
-  let body = "";
+function item(c) {
+  const [sym, label, cls] = KIND[c.type] || ["·", c.type, ""];
+  const head = `<span class="tag ${cls}"><i>${sym}</i>${label}</span>${c.group ? `<span class="sect">${esc(c.group)}</span>` : ""}`;
+  let b;
   switch (c.type) {
-    case "added":
-      body = `<h3>${esc(c.q)}</h3><div class="text">${linkify(esc(c.a))}</div>`; break;
-    case "removed":
-      body = `<h3>${esc(c.q)}</h3><details class="collapse"><summary>Oud antwoord tonen</summary><div class="text removed">${esc(c.a)}</div></details>`; break;
-    case "changed":
-      body = `<h3>${esc(c.q)}</h3><div class="text">${diffHtml(compactDiff(c.diff))}</div>
-        <details class="collapse"><summary>Volledige tekst met markeringen</summary><div class="text">${diffHtml(c.diff)}</div></details>`; break;
-    case "question_renamed":
-      body = `<h3>${diffHtml(c.q_diff)}</h3>` + (c.diff ? `<div class="text">${diffHtml(compactDiff(c.diff))}</div>` : `<div class="baseline">Antwoord ongewijzigd.</div>`); break;
-    case "moved":
-      body = `<h3>${esc(c.q)}</h3><div>Van <del>${esc(c.old)}</del> naar <ins>${esc(c.new)}</ins></div>`; break;
-    case "group_renamed":
-      body = `<h3>${diffHtml(c.diff)}</h3>`; break;
-    default:
-      body = `<h3>${esc(c.title)}</h3>`;
+    case "added": b = `<h3>${esc(c.q)}</h3><div class="body">${linkify(esc(c.a))}</div>`; break;
+    case "removed": b = `<h3>${esc(c.q)}</h3><details class="more"><summary>oude tekst</summary><div class="body old">${esc(c.a)}</div></details>`; break;
+    case "changed": b = `<h3>${esc(c.q)}</h3><div class="body">${diffHtml(compactDiff(c.diff))}</div>` +
+      (c.diff.some(([t, s]) => t === "eq" && s.length >= 400) ? `<details class="more"><summary>volledige tekst</summary><div class="body">${diffHtml(c.diff)}</div></details>` : ""); break;
+    case "question_renamed": b = `<h3>${diffHtml(c.q_diff)}</h3>` + (c.diff ? `<div class="body">${diffHtml(compactDiff(c.diff))}</div>` : `<div class="note">Antwoord ongewijzigd.</div>`); break;
+    case "moved": b = `<h3>${esc(c.q)}</h3><div>Van <del>${esc(c.old)}</del> naar <ins>${esc(c.new)}</ins></div>`; break;
+    case "group_renamed": b = `<h3>${diffHtml(c.diff)}</h3>`; break;
+    default: b = `<h3>${esc(c.title)}</h3>`;
   }
-  return `<div class="card"><div class="meta"><span class="badge ${cls}">${label}</span>${grp}</div>${body}</div>`;
+  return `<article class="item">${head}${b}</article>`;
 }
 
-let LOG = { entries: [] }, FAQ = { groups: [] };
+let LOG = { entries: [] }, FAQ = { groups: [] }, TAB = "log";
 
 function renderLog() {
-  const q = document.getElementById("q-log").value.toLowerCase().trim();
+  const q = document.getElementById("q").value.toLowerCase().trim();
   const ft = document.getElementById("f-type").value;
   const html = LOG.entries.map(e => {
-    if (e.baseline) {
-      if (q || ft) return "";
-      return `<div class="day"><h2>${fmtDate(e.date)}</h2><div class="card baseline">${esc(e.summary)}</div></div>`;
-    }
-    const items = e.changes.filter(c => (!ft || family(c.type) === ft) && (!q || JSON.stringify(c).toLowerCase().includes(q)));
-    if (!items.length) return "";
-    return `<div class="day"><h2>${fmtDate(e.date)} <small>${items.length} wijziging${items.length === 1 ? "" : "en"}</small></h2>${items.map(card).join("")}</div>`;
+    const when = n => `<div class="when"><span class="d">${fmtShort(e.date)}</span>${fmtWeekday(e.date)}<br><span class="n">${n}</span></div>`;
+    if (e.baseline) return (q || ft) ? "" : `<section class="entry">${when("start")}<div><p class="note">${esc(e.summary)} Vanaf hier wordt elke wijziging vastgelegd.</p></div></section>`;
+    const list = e.changes.filter(c => (!ft || family(c.type) === ft) && (!q || JSON.stringify(c).toLowerCase().includes(q)));
+    if (!list.length) return "";
+    return `<section class="entry">${when(list.length + (list.length === 1 ? " wijziging" : " wijzigingen"))}<div>${list.map(item).join("")}</div></section>`;
   }).join("");
-  document.getElementById("log").innerHTML = html || `<div class="empty">Geen wijzigingen gevonden.</div>`;
+  document.getElementById("tab-log").innerHTML = html || `<div class="empty">Niets gevonden.</div>`;
 }
 
 function renderFaq() {
-  const q = document.getElementById("q-faq").value.toLowerCase().trim();
+  const q = document.getElementById("q").value.toLowerCase().trim();
   const html = FAQ.groups.map(g => {
-    const items = g.items.filter(it => !q || (it.q + " " + it.a).toLowerCase().includes(q));
-    if (!items.length) return "";
-    return `<h2 class="group-title">${esc(g.title)}</h2>` + items.map(it =>
-      `<details class="faq"${q ? " open" : ""}><summary>${esc(it.q)}</summary><div class="text">${linkify(esc(it.a))}</div></details>`).join("");
+    const its = g.items.filter(it => !q || (it.q + " " + it.a).toLowerCase().includes(q));
+    if (!its.length) return "";
+    return `<section><h2>${esc(g.title)}</h2>${its.map(it =>
+      `<details${q ? " open" : ""}><summary>${esc(it.q)}</summary><div class="body">${linkify(esc(it.a))}</div></details>`).join("")}</section>`;
   }).join("");
-  document.getElementById("faq").innerHTML = html || `<div class="empty">Niets gevonden.</div>`;
+  document.getElementById("tab-faq").innerHTML = html || `<div class="empty">Niets gevonden.</div>`;
 }
 
-function renderStats() {
+function renderTicker() {
   const real = LOG.entries.filter(e => !e.baseline);
   const nQ = FAQ.groups.reduce((n, g) => n + g.items.length, 0);
-  const last = real[0] ? fmtDate(real[0].date) : "nog geen";
-  document.getElementById("stats").innerHTML = [
-    [LOG.last_checked || "", "laatst gecontroleerd"],
-    [last, "laatste wijziging"],
-    [real.length, "dagen met wijzigingen"],
-    [nQ, "vragen nu online"],
-  ].map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${l}</span></div>`).join("");
+  const since = LOG.entries.length ? fmtShort(LOG.entries[LOG.entries.length - 1].date) : "";
+  document.getElementById("ticker").innerHTML = [
+    ["Laatste controle", LOG.last_checked || "nog niet"],
+    ["Laatste wijziging", real[0] ? fmtShort(real[0].date) : "nog geen"],
+    ["Vragen online", nQ],
+    ["Gevolgd sinds", since],
+  ].map(([k, v]) => `<span>${k}: <b>${esc(v)}</b></span>`).join("");
 }
 
-document.querySelectorAll("nav.tabs button").forEach(b => b.addEventListener("click", () => {
-  document.querySelectorAll("nav.tabs button").forEach(x => x.classList.toggle("active", x === b));
-  document.getElementById("tab-log").classList.toggle("hidden", b.dataset.tab !== "log");
-  document.getElementById("tab-faq").classList.toggle("hidden", b.dataset.tab !== "faq");
+function render() { TAB === "log" ? renderLog() : renderFaq(); }
+
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => {
+  TAB = b.dataset.tab;
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+  document.getElementById("tab-log").classList.toggle("hidden", TAB !== "log");
+  document.getElementById("tab-faq").classList.toggle("hidden", TAB !== "faq");
+  document.getElementById("logtools").classList.toggle("hidden", TAB !== "log");
+  render();
 }));
-document.getElementById("q-log").addEventListener("input", renderLog);
+document.getElementById("q").addEventListener("input", render);
 document.getElementById("f-type").addEventListener("change", renderLog);
-document.getElementById("q-faq").addEventListener("input", renderFaq);
 
 Promise.all([
   fetch("data/changes.json", { cache: "no-store" }).then(r => r.json()),
   fetch("data/faq.json", { cache: "no-store" }).then(r => r.json()),
-]).then(([log, faq]) => { LOG = log; FAQ = faq; renderStats(); renderLog(); renderFaq(); })
-  .catch(() => { document.getElementById("log").innerHTML = `<div class="empty">Nog geen gegevens. De eerste controle draait binnenkort.</div>`; });
+]).then(([l, f]) => { LOG = l; FAQ = f; renderTicker(); renderLog(); renderFaq(); })
+  .catch(() => { document.getElementById("tab-log").innerHTML = `<div class="empty">Nog geen gegevens.</div>`; });
 </script>
 </body>
 </html>
