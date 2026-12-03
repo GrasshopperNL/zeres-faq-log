@@ -2,8 +2,15 @@ name: Controleer Zeres FAQ
 
 on:
   schedule:
-    # Dagelijks om 05:17 UTC (06:17 of 07:17 Nederlandse tijd)
-    - cron: "17 5 * * *"
+    # Doel: dagelijks om 07:00 Nederlandse tijd. Cron werkt in UTC, daarom zowel
+    # 05:00 UTC (zomertijd) als 06:00 UTC (wintertijd); de run die voor 07:00 NL valt
+    # stopt direct. De latere tijden zijn reserve, omdat GitHub geplande runs soms
+    # vertraagt of overslaat. Na een geslaagde controle stoppen latere runs die dag.
+    - cron: "0 5 * * *"
+    - cron: "0 6 * * *"
+    - cron: "47 9 * * *"
+    - cron: "17 14 * * *"
+    - cron: "47 19 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -19,17 +26,37 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Al gecontroleerd vandaag?
+        id: guard
+        run: |
+          today=$(TZ=Europe/Amsterdam date +%Y-%m-%d)
+          hour=$(TZ=Europe/Amsterdam date +%-H)
+          last=$(python3 -c "import json;print(json.load(open('docs/data/changes.json')).get('last_checked',''))" 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" -lt 7 ]; then
+            echo "Nog voor 07:00 Nederlandse tijd, deze run slaat over."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "${last:0:10}" = "$today" ]; then
+            echo "Vandaag ($today) al gecontroleerd om $last, deze run slaat over."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Afhankelijkheden installeren
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r scraper/requirements.txt
 
       - name: FAQ ophalen en vergelijken
+        if: steps.guard.outputs.skip != 'true'
         run: python scraper/check_faq.py
 
       - name: Wijzigingen committen
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "zeres-faq-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -44,4 +71,5 @@ jobs:
             msg="Controle $(TZ=Europe/Amsterdam date +%Y-%m-%d): geen wijzigingen"
           fi
           git commit -m "$msg"
+          git pull --rebase
           git push
