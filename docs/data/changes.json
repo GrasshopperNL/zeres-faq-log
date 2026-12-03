@@ -1,6 +1,105 @@
 {
   "entries": [
     {
+      "date": "2026-12-03",
+      "time": "2026-12-03 08:23",
+      "changes": [
+        {
+          "type": "group_renamed",
+          "old": "Uitbetaling 2026 (bijgewerkt op 1 december 2026)",
+          "new": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "diff": [
+            [
+              "eq",
+              "Uitbetaling 2026 (bijgewerkt op "
+            ],
+            [
+              "del",
+              "1"
+            ],
+            [
+              "ins",
+              "3"
+            ],
+            [
+              "eq",
+              " december 2026)"
+            ]
+          ]
+        },
+        {
+          "type": "added",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Voorschot over Q1, Q2 en Q3 2026 uitbetaald",
+          "a": "Op 2 en 3 december heeft Zeres een voorschot uitbetaald over het eerste, tweede en derde kwartaal van 2026. Het voorschot bedraagt maximaal € 100 per kwartaal, met een maximum van € 300 in totaal.\n\nDe ERE-prijzen, nodig voor de berekening van uw uitbetaling, zijn vastgesteld op:\nQ1: € 0,44\nQ2: € 0,46\nQ3: € 0,42\nGemiddeld komt dat neer op € 0,12 per kWh.\n\nU heeft het voorschot ontvangen als u aan alle onderstaande voorwaarden voldoet:\n\n- u was vóór 1 december 2026 aangemeld;\n- u heeft de volmacht getekend;\n- uw laadstroom is bij ons bekend: via een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat uw laadpaal automatisch is gekoppeld;\n- u heeft een geldig IBAN en EAN opgegeven;\n- u heeft uw energiefactuur aangeleverd;\n- uw totale laadvolume lag tussen 50 kWh en 10.000 kWh.\n\nBij een laadvolume van 10.000 kWh of meer voeren wij aanvullende controles uit.\n\nPartnercodes en vriendenkorting zijn nog niet in het voorschot verwerkt. Die worden meegenomen bij de finale uitbetaling in februari 2027. Na die uitbetaling ontvangt u ook de specificatie.\n\nGeen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft zelf na in de portal."
+        },
+        {
+          "type": "removed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 1 december 2026)",
+          "q": "Wanneer betaalt Zeres uit?",
+          "a": "Eerste week december 2026 betalen wij een voorschot over het eerste, tweede en derde kwartaal. Heeft u over het eerste kwartaal al een voorschot ontvangen, dan krijgt u nu een voorschot over het tweede en derde kwartaal.\n\nEind januari of begin februari 2027 betalen wij het vierde kwartaal uit, samen met het restant over heel 2026. Eerst berekenen en controleren wij het hele jaar. U ontvangt dan een specificatie over heel 2026.\n\nWijzigt de planning, dan leest u het op deze pagina."
+        },
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Kom ik in aanmerking voor het voorschot?",
+          "diff": [
+            [
+              "eq",
+              "U ontvangt een voorschot als:\n• u zich vóór 1 "
+            ],
+            [
+              "del",
+              "oktober"
+            ],
+            [
+              "ins",
+              "december"
+            ],
+            [
+              "eq",
+              " 2026 bij Zeres heeft aangemeld;\n• u de volmacht heeft getekend. Die is nodig voor de formele inboeking bij de NEa;\n• uw laadpaal een ingebouwde MID-meter heeft;\n• uw laadvolume bij ons bekend is: wij lezen uw laadpaal automatisch uit, of u heeft uw laadvolume zelf ingevuld en bewijs geüpload;\n• uw energiefactuur is geüpload."
+            ],
+            [
+              "ins",
+              "\nDe IBAN en de EAN moeten ook correct zijn ingevuld."
+            ],
+            [
+              "eq",
+              "\n\nHeeft u zich na 1 oktober aangemeld, dan ontvangt u uw vergoeding over 2026 bij de uitbetaling eind januari."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Hoe hoog is het voorschot?",
+          "diff": [
+            [
+              "eq",
+              "Het voorschot is 50% van de mogelijke uitbetaling, met een maximum van € 100"
+            ],
+            [
+              "ins",
+              " per kwartaal"
+            ],
+            [
+              "eq",
+              "."
+            ],
+            [
+              "ins",
+              " (maximaal € 300,- voor de drie kwartalen samen)"
+            ],
+            [
+              "eq",
+              " Het restant ontvangt u eind januari 2027, zodra wij het hele jaar hebben berekend en gecontroleerd."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "time": "2026-12-02 17:19",
       "baseline": true,
@@ -8,5 +107,5 @@
       "changes": []
     }
   ],
-  "last_checked": "2026-12-02 17:35"
+  "last_checked": "2026-12-03 08:23"
 }
