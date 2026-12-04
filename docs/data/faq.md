@@ -1,40 +1,41 @@
 # Zeres FAQ
 
 Bron: https://www.zeres.nl/faq/  
-Opgehaald: 2026-12-03 08:23
+Opgehaald: 2026-12-04 06:41
 
 ## Uitbetaling 2026 (bijgewerkt op 3 december 2026)
 
 ### Voorschot over Q1, Q2 en Q3 2026 uitbetaald
 
-Op 2 en 3 december heeft Zeres een voorschot uitbetaald over het eerste, tweede en derde kwartaal van 2026. Het voorschot bedraagt maximaal € 100 per kwartaal, met een maximum van € 300 in totaal.
+Op 2 en 3 december heeft Zeres een voorschot uitbetaald over het eerste, tweede en derde kwartaal van 2026. Het voorschot is 50% van uw berekende vergoeding, met een maximum van € 100 per kwartaal en € 300 in totaal. Het bedrag dat u heeft ontvangen, ziet u in de portal en in de Zeres-app.
+Voor de berekening gebruiken wij de prijzen waarvoor Zeres uw ERE's heeft verkocht:
 
-De ERE-prijzen, nodig voor de berekening van uw uitbetaling, zijn vastgesteld op:
-Q1: € 0,44
-Q2: € 0,46
-Q3: € 0,42
-Gemiddeld komt dat neer op € 0,12 per kWh.
+Q1: € 0,44 per ERE
+Q2: € 0,46 per ERE
+Q3: € 0,42 per ERE
 
+Gemiddeld komt dat neer op ongeveer € 0,12 per kWh, na commissie. Deze prijzen liggen hoger dan de huidige marktprijs, omdat Zeres de ERE's eerder heeft verkocht.
 U heeft het voorschot ontvangen als u aan alle onderstaande voorwaarden voldoet:
-
 - u was vóór 1 december 2026 aangemeld;
 - u heeft de volmacht getekend;
+- uw laadpaal heeft een ingebouwde MID-meter
 - uw laadstroom is bij ons bekend: via een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat uw laadpaal automatisch is gekoppeld;
-- u heeft een geldig IBAN en EAN opgegeven;
+- u heeft een geldig IBAN en en een geldige EAN-code opgegeven;
 - u heeft uw energiefactuur aangeleverd;
 - uw totale laadvolume lag tussen 50 kWh en 10.000 kWh.
-
 Bij een laadvolume van 10.000 kWh of meer voeren wij aanvullende controles uit.
 
 Partnercodes en vriendenkorting zijn nog niet in het voorschot verwerkt. Die worden meegenomen bij de finale uitbetaling in februari 2027. Na die uitbetaling ontvangt u ook de specificatie.
-
-Geen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft zelf na in de portal.
+Geen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft zelf na in de portal. Vul ontbrekende gegevens aan, dan ontvangt u uw volledige uitbetaling in februari 2027.
 
 ### Netto-afname-limiet: Zeres gebruikt bruto-afname-limiet
 
 Per kalenderjaar mag een huishouden niet meer kWh aan laadsessies laten inboeken dan daadwerkelijke stroomafname van het net in datzelfde jaar.
 
 Kortom: de ERE-vergoeding heeft een maximum van het totaal aantal kWh die in een periode is gekocht bij de energieleverancier.
+
+Voorbeeld: u betaald per jaar voor 3.000 kWh aan stroom.
+Er kan dan niet meer dan 3.000 kWh aan laadstroom worden ingeboekt.
 
 De formulering van de NEa (zie de NEa website):
 Dit betekent dat in het geval dat de bruto inkoop op de netaansluiting lager is dan wat er geleverd is aan vervoer, het volume dat gemeten wordt op het bemeterd leverpunt verlaagd moet worden naar het volume dat uit het net is afgenomen. Voor de meeste thuislaadsituaties zal dit betekenen dat het aan voertuigen geleverde volume volledig is in te boeken.
@@ -53,19 +54,22 @@ Ja. Het Register Energie voor Vervoer (REV) van de NEa is geopend. Wij boeken uw
 
 ### Kom ik in aanmerking voor het voorschot?
 
-U ontvangt een voorschot als:
-• u zich vóór 1 december 2026 bij Zeres heeft aangemeld;
-• u de volmacht heeft getekend. Die is nodig voor de formele inboeking bij de NEa;
-• uw laadpaal een ingebouwde MID-meter heeft;
-• uw laadvolume bij ons bekend is: wij lezen uw laadpaal automatisch uit, of u heeft uw laadvolume zelf ingevuld en bewijs geüpload;
-• uw energiefactuur is geüpload.
-De IBAN en de EAN moeten ook correct zijn ingevuld.
+U heeft het voorschot ontvangen als u aan alle onderstaande voorwaarden voldoet:
 
-Heeft u zich na 1 oktober aangemeld, dan ontvangt u uw vergoeding over 2026 bij de uitbetaling eind januari.
+- u was vóór 1 december 2026 aangemeld;
+- u heeft de volmacht getekend;
+- uw laadpaal heeft een ingebouwde MID-meter
+- uw laadstroom is bij ons bekend: via een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat uw laadpaal automatisch is gekoppeld;
+- u heeft een geldig IBAN en en een geldige EAN-code opgegeven;
+- u heeft uw energiefactuur aangeleverd;
+- uw totale laadvolume lag tussen 50 kWh en 10.000 kWh.
+
+Geen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft zelf na in de portal.
+Vul ontbrekende gegevens aan, dan ontvangt u uw volledige uitbetaling in februari 2027.
 
 ### Hoe hoog is het voorschot?
 
-Het voorschot is 50% van de mogelijke uitbetaling, met een maximum van € 100 per kwartaal. (maximaal € 300,- voor de drie kwartalen samen) Het restant ontvangt u eind januari 2027, zodra wij het hele jaar hebben berekend en gecontroleerd.
+Op 2 en 3 december heeft Zeres een voorschot uitbetaald over het eerste, tweede en derde kwartaal van 2026. Het voorschot is 50% van uw berekende vergoeding, met een maximum van € 100 per kwartaal en € 300 in totaal. Het bedrag dat u heeft ontvangen, ziet u in de portal en in de Zeres-app.
 
 ### Waarom krijg ik een voorschot en niet het volledige bedrag?
 

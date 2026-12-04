@@ -1,6 +1,808 @@
 {
   "entries": [
     {
+      "date": "2026-12-04",
+      "time": "2026-12-04 06:41",
+      "changes": [
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Voorschot over Q1, Q2 en Q3 2026 uitbetaald",
+          "diff": [
+            [
+              "eq",
+              "Op 2 en 3 december heeft Zeres een voorschot uitbetaald over het eerste, tweede en derde kwartaal van 2026. Het voorschot "
+            ],
+            [
+              "del",
+              "bedraagt"
+            ],
+            [
+              "ins",
+              "is"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "maximaal"
+            ],
+            [
+              "ins",
+              "50%"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "€"
+            ],
+            [
+              "ins",
+              "van"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "100"
+            ],
+            [
+              "ins",
+              "uw"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "per"
+            ],
+            [
+              "ins",
+              "berekende"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "kwartaal"
+            ],
+            [
+              "ins",
+              "vergoeding"
+            ],
+            [
+              "eq",
+              ", met een maximum van € "
+            ],
+            [
+              "ins",
+              "100 per kwartaal en € "
+            ],
+            [
+              "eq",
+              "300 in totaal."
+            ],
+            [
+              "del",
+              "\n\nDe"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "ERE-prijzen"
+            ],
+            [
+              "ins",
+              "Het bedrag dat u heeft ontvangen"
+            ],
+            [
+              "eq",
+              ", "
+            ],
+            [
+              "del",
+              "nodig"
+            ],
+            [
+              "ins",
+              "ziet"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "voor"
+            ],
+            [
+              "ins",
+              "u in de portal en in de Zeres-app.\nVoor"
+            ],
+            [
+              "eq",
+              " de berekening "
+            ],
+            [
+              "del",
+              "van"
+            ],
+            [
+              "ins",
+              "gebruiken wij de prijzen waarvoor Zeres"
+            ],
+            [
+              "eq",
+              " uw "
+            ],
+            [
+              "del",
+              "uitbetaling,"
+            ],
+            [
+              "ins",
+              "ERE's"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "zijn"
+            ],
+            [
+              "ins",
+              "heeft"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "vastgesteld op"
+            ],
+            [
+              "ins",
+              "verkocht"
+            ],
+            [
+              "eq",
+              ":"
+            ],
+            [
+              "del",
+              "\n"
+            ],
+            [
+              "ins",
+              "\n\n"
+            ],
+            [
+              "eq",
+              "Q1: € 0,44"
+            ],
+            [
+              "ins",
+              " per ERE"
+            ],
+            [
+              "eq",
+              "\nQ2: € 0,46"
+            ],
+            [
+              "ins",
+              " per ERE"
+            ],
+            [
+              "eq",
+              "\nQ3: € 0,42"
+            ],
+            [
+              "del",
+              "\n"
+            ],
+            [
+              "ins",
+              " per ERE\n\n"
+            ],
+            [
+              "eq",
+              "Gemiddeld komt dat neer op "
+            ],
+            [
+              "ins",
+              "ongeveer "
+            ],
+            [
+              "eq",
+              "€ 0,12 per kWh"
+            ],
+            [
+              "ins",
+              ", na commissie"
+            ],
+            [
+              "eq",
+              "."
+            ],
+            [
+              "del",
+              "\n\n"
+            ],
+            [
+              "ins",
+              " Deze prijzen liggen hoger dan de huidige marktprijs, omdat Zeres de ERE's eerder heeft verkocht.\n"
+            ],
+            [
+              "eq",
+              "U heeft het voorschot ontvangen als u aan alle onderstaande voorwaarden voldoet:"
+            ],
+            [
+              "del",
+              "\n\n"
+            ],
+            [
+              "ins",
+              "\n"
+            ],
+            [
+              "eq",
+              "- u was vóór 1 december 2026 aangemeld;\n- u heeft de volmacht getekend;"
+            ],
+            [
+              "ins",
+              "\n- uw laadpaal heeft een ingebouwde MID-meter"
+            ],
+            [
+              "eq",
+              "\n- uw laadstroom is bij ons bekend: via een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat uw laadpaal automatisch is gekoppeld;\n- u heeft een geldig IBAN en "
+            ],
+            [
+              "ins",
+              "en een geldige "
+            ],
+            [
+              "eq",
+              "EAN"
+            ],
+            [
+              "ins",
+              "-code"
+            ],
+            [
+              "eq",
+              " opgegeven;\n- u heeft uw energiefactuur aangeleverd;\n- uw totale laadvolume lag tussen 50 kWh en 10.000 kWh."
+            ],
+            [
+              "del",
+              "\n\n"
+            ],
+            [
+              "ins",
+              "\n"
+            ],
+            [
+              "eq",
+              "Bij een laadvolume van 10.000 kWh of meer voeren wij aanvullende controles uit.\n\nPartnercodes en vriendenkorting zijn nog niet in het voorschot verwerkt. Die worden meegenomen bij de finale uitbetaling in februari 2027. Na die uitbetaling ontvangt u ook de specificatie."
+            ],
+            [
+              "del",
+              "\n\n"
+            ],
+            [
+              "ins",
+              "\n"
+            ],
+            [
+              "eq",
+              "Geen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft zelf na in de portal."
+            ],
+            [
+              "ins",
+              " Vul ontbrekende gegevens aan, dan ontvangt u uw volledige uitbetaling in februari 2027."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Netto-afname-limiet: Zeres gebruikt bruto-afname-limiet",
+          "diff": [
+            [
+              "eq",
+              "Per kalenderjaar mag een huishouden niet meer kWh aan laadsessies laten inboeken dan daadwerkelijke stroomafname van het net in datzelfde jaar.\n\nKortom: de ERE-vergoeding heeft een maximum van het totaal aantal kWh die in een periode is gekocht bij de energieleverancier"
+            ],
+            [
+              "ins",
+              ".\n\nVoorbeeld: u betaald per jaar voor 3.000 kWh aan stroom.\nEr kan dan niet meer dan 3.000 kWh aan laadstroom worden ingeboekt"
+            ],
+            [
+              "eq",
+              ".\n\nDe formulering van de NEa (zie de NEa website):\nDit betekent dat in het geval dat de bruto inkoop op de netaansluiting lager is dan wat er geleverd is aan vervoer, het volume dat gemeten wordt op het bemeterd leverpunt verlaagd moet worden naar het volume dat uit het net is afgenomen. Voor de meeste thuislaadsituaties zal dit betekenen dat het aan voertuigen geleverde volume volledig is in te boeken.\n\nDit moet per inboeking aangetoond worden. Wordt er bijvoorbeeld per kwartaal ingeboekt, dan moeten ook kwartaaldata verzameld worden om aan te tonen dat de ingeboekte hoeveelheid niet hoger is dan de bruto hoeveelheid in dat kwartaal ingekochte elektriciteit uit het net.\n\nRekenvoorbeeld:\n\nSituatie 1: U heeft 5.000 kWh ingekocht uit het net en 2.000 kWh teruggeleverd. Er is 4.000 kWh geleverd aan vervoer via het bemeterd leverpunt. U kunt maximaal 4.000 kWh inboeken.\n\nSituatie 2: U heeft 5.000 kWh ingekocht uit het net en 2.000 kWh teruggeleverd. Er is 6.000 kWh geleverd aan vervoer via het bemeterd leverpunt. U kunt maximaal 5.000 kWh inboeken."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Kom ik in aanmerking voor het voorschot?",
+          "diff": [
+            [
+              "eq",
+              "U "
+            ],
+            [
+              "del",
+              "ontvangt"
+            ],
+            [
+              "ins",
+              "heeft"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "een"
+            ],
+            [
+              "ins",
+              "het"
+            ],
+            [
+              "eq",
+              " voorschot "
+            ],
+            [
+              "ins",
+              "ontvangen "
+            ],
+            [
+              "eq",
+              "als"
+            ],
+            [
+              "del",
+              ":\n•"
+            ],
+            [
+              "eq",
+              " u "
+            ],
+            [
+              "del",
+              "zich"
+            ],
+            [
+              "ins",
+              "aan alle onderstaande voorwaarden voldoet:\n\n- u was"
+            ],
+            [
+              "eq",
+              " vóór 1 december 2026 "
+            ],
+            [
+              "del",
+              "bij Zeres heeft "
+            ],
+            [
+              "eq",
+              "aangemeld;\n"
+            ],
+            [
+              "del",
+              "•"
+            ],
+            [
+              "ins",
+              "-"
+            ],
+            [
+              "eq",
+              " u"
+            ],
+            [
+              "ins",
+              " heeft"
+            ],
+            [
+              "eq",
+              " de volmacht "
+            ],
+            [
+              "del",
+              "heeft "
+            ],
+            [
+              "eq",
+              "getekend"
+            ],
+            [
+              "del",
+              ". Die is nodig voor de formele inboeking bij de NEa"
+            ],
+            [
+              "eq",
+              ";\n"
+            ],
+            [
+              "del",
+              "•"
+            ],
+            [
+              "ins",
+              "-"
+            ],
+            [
+              "eq",
+              " uw laadpaal"
+            ],
+            [
+              "ins",
+              " heeft"
+            ],
+            [
+              "eq",
+              " een ingebouwde MID-meter"
+            ],
+            [
+              "del",
+              " heeft;"
+            ],
+            [
+              "eq",
+              "\n"
+            ],
+            [
+              "del",
+              "•"
+            ],
+            [
+              "ins",
+              "-"
+            ],
+            [
+              "eq",
+              " uw "
+            ],
+            [
+              "del",
+              "laadvolume"
+            ],
+            [
+              "ins",
+              "laadstroom is"
+            ],
+            [
+              "eq",
+              " bij ons bekend"
+            ],
+            [
+              "del",
+              " is"
+            ],
+            [
+              "eq",
+              ": "
+            ],
+            [
+              "del",
+              "wij"
+            ],
+            [
+              "ins",
+              "via"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "lezen"
+            ],
+            [
+              "ins",
+              "een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat"
+            ],
+            [
+              "eq",
+              " uw laadpaal automatisch "
+            ],
+            [
+              "del",
+              "uit,"
+            ],
+            [
+              "ins",
+              "is"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "of"
+            ],
+            [
+              "ins",
+              "gekoppeld;\n- u heeft een geldig IBAN en en een geldige EAN-code opgegeven;\n-"
+            ],
+            [
+              "eq",
+              " u heeft uw "
+            ],
+            [
+              "ins",
+              "energiefactuur aangeleverd;\n- uw totale "
+            ],
+            [
+              "eq",
+              "laadvolume"
+            ],
+            [
+              "ins",
+              " lag tussen 50 kWh en 10.000 kWh.\n\nGeen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft"
+            ],
+            [
+              "eq",
+              " zelf "
+            ],
+            [
+              "del",
+              "ingevuld"
+            ],
+            [
+              "ins",
+              "na"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "en bewijs geüpload;\n• uw energiefactuur is geüpload.\nDe IBAN en"
+            ],
+            [
+              "ins",
+              "in"
+            ],
+            [
+              "eq",
+              " de "
+            ],
+            [
+              "del",
+              "EAN"
+            ],
+            [
+              "ins",
+              "portal.\nVul"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "moeten"
+            ],
+            [
+              "ins",
+              "ontbrekende"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "ook"
+            ],
+            [
+              "ins",
+              "gegevens"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "correct zijn ingevuld.\n\nHeeft u zich na 1 oktober aangemeld"
+            ],
+            [
+              "ins",
+              "aan"
+            ],
+            [
+              "eq",
+              ", dan ontvangt u uw "
+            ],
+            [
+              "del",
+              "vergoeding over 2026 bij de"
+            ],
+            [
+              "ins",
+              "volledige"
+            ],
+            [
+              "eq",
+              " uitbetaling "
+            ],
+            [
+              "del",
+              "eind"
+            ],
+            [
+              "ins",
+              "in"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "januari"
+            ],
+            [
+              "ins",
+              "februari 2027"
+            ],
+            [
+              "eq",
+              "."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Hoe hoog is het voorschot?",
+          "diff": [
+            [
+              "ins",
+              "Op 2 en 3 december heeft Zeres een voorschot uitbetaald over het eerste, tweede en derde kwartaal van 2026. "
+            ],
+            [
+              "eq",
+              "Het voorschot is 50% van "
+            ],
+            [
+              "del",
+              "de"
+            ],
+            [
+              "ins",
+              "uw"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "mogelijke"
+            ],
+            [
+              "ins",
+              "berekende"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "uitbetaling"
+            ],
+            [
+              "ins",
+              "vergoeding"
+            ],
+            [
+              "eq",
+              ", met een maximum van € 100 per kwartaal"
+            ],
+            [
+              "del",
+              "."
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "(maximaal"
+            ],
+            [
+              "ins",
+              "en"
+            ],
+            [
+              "eq",
+              " € 300"
+            ],
+            [
+              "ins",
+              " in totaal. Het bedrag dat u heeft ontvangen"
+            ],
+            [
+              "eq",
+              ","
+            ],
+            [
+              "del",
+              "-"
+            ],
+            [
+              "eq",
+              " "
+            ],
+            [
+              "del",
+              "voor"
+            ],
+            [
+              "ins",
+              "ziet u in"
+            ],
+            [
+              "eq",
+              " de "
+            ],
+            [
+              "del",
+              "drie kwartalen samen) Het restant ontvangt u eind januari 2027, zodra wij het hele jaar hebben berekend"
+            ],
+            [
+              "ins",
+              "portal"
+            ],
+            [
+              "eq",
+              " en "
+            ],
+            [
+              "del",
+              "gecontroleerd"
+            ],
+            [
+              "ins",
+              "in de Zeres-app"
+            ],
+            [
+              "eq",
+              "."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "time": "2026-12-03 08:23",
       "changes": [
@@ -107,5 +909,5 @@
       "changes": []
     }
   ],
-  "last_checked": "2026-12-03 08:23"
+  "last_checked": "2026-12-04 06:41"
 }
