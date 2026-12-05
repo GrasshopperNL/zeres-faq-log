@@ -2,13 +2,24 @@ name: Controleer Zeres FAQ
 
 on:
   schedule:
-    # Doel: dagelijks om 07:00 Nederlandse tijd. Cron werkt in UTC, daarom zowel
-    # 05:00 UTC (zomertijd) als 06:00 UTC (wintertijd); de run die voor 07:00 NL valt
-    # stopt direct. De latere tijden zijn reserve, omdat GitHub geplande runs soms
-    # vertraagt of overslaat. Na een geslaagde controle stoppen latere runs die dag.
-    - cron: "0 5 * * *"
-    - cron: "0 6 * * *"
+    # Doel: dagelijks rond 07:00 Nederlandse tijd. Cron werkt in UTC, daarom starten
+    # we zowel om 05:xx UTC (zomertijd) als om 06:xx UTC (wintertijd); een run die voor
+    # 07:00 NL valt stopt direct.
+    # GitHub start geplande runs vaak uren te laat, vooral op het hele uur. Daarom
+    # oneven minuten en elk half uur een reserverun tot ongeveer 12:00 NL, plus twee
+    # late reserves. Na een geslaagde controle stoppen alle latere runs die dag.
+    - cron: "7 5 * * *"
+    - cron: "37 5 * * *"
+    - cron: "7 6 * * *"
+    - cron: "37 6 * * *"
+    - cron: "13 7 * * *"
+    - cron: "43 7 * * *"
+    - cron: "13 8 * * *"
+    - cron: "43 8 * * *"
+    - cron: "17 9 * * *"
     - cron: "47 9 * * *"
+    - cron: "23 10 * * *"
+    - cron: "53 10 * * *"
     - cron: "17 14 * * *"
     - cron: "47 19 * * *"
   workflow_dispatch: {}
