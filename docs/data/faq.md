@@ -1,7 +1,7 @@
 # Zeres FAQ
 
 Bron: https://www.zeres.nl/faq/  
-Opgehaald: 2026-12-04 06:41
+Opgehaald: 2026-12-06 08:05
 
 ## Uitbetaling 2026 (bijgewerkt op 3 december 2026)
 
@@ -15,17 +15,19 @@ Q2: € 0,46 per ERE
 Q3: € 0,42 per ERE
 
 Gemiddeld komt dat neer op ongeveer € 0,12 per kWh, na commissie. Deze prijzen liggen hoger dan de huidige marktprijs, omdat Zeres de ERE's eerder heeft verkocht.
+
 U heeft het voorschot ontvangen als u aan alle onderstaande voorwaarden voldoet:
 - u was vóór 1 december 2026 aangemeld;
 - u heeft de volmacht getekend;
 - uw laadpaal heeft een ingebouwde MID-meter
-- uw laadstroom is bij ons bekend: via een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat uw laadpaal automatisch is gekoppeld;
+- uw laadstroom is bij ons bekend: via een laadsessiebestand met duidelijke start- en stoptijden en volumes, of doordat uw laadpaal automatisch is gekoppeld; (peildatum 11 november 2026)
 - u heeft een geldig IBAN en en een geldige EAN-code opgegeven;
-- u heeft uw energiefactuur aangeleverd;
+- u heeft uw energiefactuur aangeleverd (voor 11 november 2026);
 - uw totale laadvolume lag tussen 50 kWh en 10.000 kWh.
 Bij een laadvolume van 10.000 kWh of meer voeren wij aanvullende controles uit.
 
 Partnercodes en vriendenkorting zijn nog niet in het voorschot verwerkt. Die worden meegenomen bij de finale uitbetaling in februari 2027. Na die uitbetaling ontvangt u ook de specificatie.
+
 Geen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorwaarden en ontbreekt er mogelijk informatie in de portal. Kijk dit alstublieft zelf na in de portal. Vul ontbrekende gegevens aan, dan ontvangt u uw volledige uitbetaling in februari 2027.
 
 ### Netto-afname-limiet: Zeres gebruikt bruto-afname-limiet
@@ -92,6 +94,7 @@ https://www.emissieautoriteit.nl/regelgeving/hernieuwbare-energie-voor-vervoer-e
 
 Toezichthouder NEa controleert streng en heeft de vereisten aangescherpt. Het is dus belangrijk dat alles goed is ingevuld in de portal:
 
+Particulieren:
 • U moet vanaf 1 januari (per kalenderjaar) eigenaar van de netaansluiting voor elektriciteit (EAN) op uw huisadres zijn (de naam, EAN nummer en adres moeten op de energiefactuur staan ter verificatie.
 • Uw laadpaal moet voorzien zijn van een geïntegreerde MID-gecertificeerde kWh-meter.
 • U geeft Zeres een volmacht voor inboeking van uw laadstroom bij de NEa en voor verhandeling van de ERE’s.
@@ -180,7 +183,9 @@ ERE's (Emissie Reductie Eenheden) bestaan sinds 1 januari 2026 als opvolger van 
 ### Hoe worden ERE's berekend?
 
 De NEa-formule is: ERE = levering [kWh] × aandeel hernieuwbaar × 183 [g/MJ] × 3,6 [MJ/kWh] / 1000. Voor netstroom geldt 50,5% hernieuwbaar (= ongeveer 0,33 ERE per kWh). Voor direct-geladen zonnestroom geldt 100% (= ongeveer 0,66 ERE per kWh, uitsluitend voor bedrijven, VvE's en overheden me GvO's). Particulieren kunnen zonnepanelen niet apart meetellen.
-De waarde van een ERE fluctueert.
+De waarde van een ERE fluctueert
+
+Kijk bij kennisbank: daar is een artikel over de waarde van de ERE.
 
 ### Voor wie zijn ERE's interessant?
 
