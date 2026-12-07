@@ -1,27 +1,7 @@
 name: Controleer Zeres FAQ
 
 on:
-  schedule:
-    # Doel: dagelijks rond 07:00 Nederlandse tijd. Cron werkt in UTC, daarom starten
-    # we zowel om 05:xx UTC (zomertijd) als om 06:xx UTC (wintertijd); een run die voor
-    # 07:00 NL valt stopt direct.
-    # GitHub start geplande runs vaak uren te laat, vooral op het hele uur. Daarom
-    # oneven minuten en elk half uur een reserverun tot ongeveer 12:00 NL, plus twee
-    # late reserves. Na een geslaagde controle stoppen alle latere runs die dag.
-    - cron: "7 5 * * *"
-    - cron: "37 5 * * *"
-    - cron: "7 6 * * *"
-    - cron: "37 6 * * *"
-    - cron: "13 7 * * *"
-    - cron: "43 7 * * *"
-    - cron: "13 8 * * *"
-    - cron: "43 8 * * *"
-    - cron: "17 9 * * *"
-    - cron: "47 9 * * *"
-    - cron: "23 10 * * *"
-    - cron: "53 10 * * *"
-    - cron: "17 14 * * *"
-    - cron: "47 19 * * *"
+  # Wordt dagelijks om 07:15 gestart door Home Assistant via de GitHub API.
   workflow_dispatch: {}
 
 permissions:
@@ -37,37 +17,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Al gecontroleerd vandaag?
-        id: guard
-        run: |
-          today=$(TZ=Europe/Amsterdam date +%Y-%m-%d)
-          hour=$(TZ=Europe/Amsterdam date +%-H)
-          last=$(python3 -c "import json;print(json.load(open('docs/data/changes.json')).get('last_checked',''))" 2>/dev/null || true)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$hour" -lt 7 ]; then
-            echo "Nog voor 07:00 Nederlandse tijd, deze run slaat over."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event_name }}" = "schedule" ] && [ "${last:0:10}" = "$today" ]; then
-            echo "Vandaag ($today) al gecontroleerd om $last, deze run slaat over."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: actions/setup-python@v5
-        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Afhankelijkheden installeren
-        if: steps.guard.outputs.skip != 'true'
         run: pip install -r scraper/requirements.txt
 
       - name: FAQ ophalen en vergelijken
-        if: steps.guard.outputs.skip != 'true'
         run: python scraper/check_faq.py
 
       - name: Wijzigingen committen
-        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "zeres-faq-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
