@@ -1,7 +1,7 @@
 name: Controleer Zeres FAQ
 
 on:
-  # Wordt dagelijks om 07:15 gestart door Home Assistant via de GitHub API.
+  # Wordt dagelijks om 06:15 gestart door Home Assistant via de GitHub API.
   workflow_dispatch: {}
 
 permissions:
