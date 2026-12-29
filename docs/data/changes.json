@@ -1,6 +1,112 @@
 {
   "entries": [
     {
+      "date": "2026-12-29",
+      "time": "2026-12-29 06:15",
+      "changes": [
+        {
+          "type": "changed",
+          "group": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
+          "q": "Netto-afname-limiet: Zeres gebruikt bruto-afname-limiet",
+          "diff": [
+            [
+              "eq",
+              "Per kalenderjaar mag een huishouden niet meer kWh aan laadsessies laten inboeken dan daadwerkelijke stroomafname van het net in datzelfde jaar.\n\nKortom: de ERE-vergoeding "
+            ],
+            [
+              "ins",
+              "(https://www.zeres.nl/kennisbank/ere-vergoeding-2026/) "
+            ],
+            [
+              "eq",
+              "heeft een maximum van het totaal aantal kWh die in een periode is gekocht bij de energieleverancier.\n\nVoorbeeld: u "
+            ],
+            [
+              "del",
+              "betaald"
+            ],
+            [
+              "ins",
+              "betaalt"
+            ],
+            [
+              "eq",
+              " per jaar voor 3.000 kWh aan stroom.\nEr kan dan niet meer dan 3.000 kWh aan laadstroom worden ingeboekt.\n\nDe formulering van de NEa (zie de NEa website):\nDit betekent dat in het geval dat de bruto inkoop op de netaansluiting lager is dan wat er geleverd is aan vervoer, het volume dat gemeten wordt op het bemeterd leverpunt verlaagd moet worden naar het volume dat uit het net is afgenomen. Voor de meeste thuislaadsituaties zal dit betekenen dat het aan voertuigen geleverde volume volledig is in te boeken.\n\nDit moet per inboeking aangetoond worden. Wordt er bijvoorbeeld per kwartaal ingeboekt, dan moeten ook kwartaaldata verzameld worden om aan te tonen dat de ingeboekte hoeveelheid niet hoger is dan de bruto hoeveelheid in dat kwartaal ingekochte elektriciteit uit het net.\n\nRekenvoorbeeld:\n\nSituatie 1: U heeft 5.000 kWh ingekocht uit het net en 2.000 kWh teruggeleverd. Er is 4.000 kWh geleverd aan vervoer via het bemeterd leverpunt. U kunt maximaal 4.000 kWh inboeken.\n\nSituatie 2: U heeft 5.000 kWh ingekocht uit het net en 2.000 kWh teruggeleverd. Er is 6.000 kWh geleverd aan vervoer via het bemeterd leverpunt. U kunt maximaal 5.000 kWh inboeken."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Opbrengst en kosten",
+          "q": "Wat zijn de kosten bij Zeres?",
+          "diff": [
+            [
+              "eq",
+              "Particulieren hebben geen kosten. Zeres "
+            ],
+            [
+              "del",
+              "betaald"
+            ],
+            [
+              "ins",
+              "betaalt"
+            ],
+            [
+              "eq",
+              " de verplichte auditkosten als onderdeel van de commissie.\n\nBedrijven en VvE's: betalen € 150,- exclusief btw per EAN per jaar voor de verplichte jaarlijkse audit tot 75.000 kWh. Erboven is het € 1.700,-per jaar. Indien er een on-site audit verplicht is (bijvoorbeeld bij zonnepanelen) door de verificateur van de NEa dan zijn de auditkosten € 1.900,- hoger."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Emissie Reductie Eenheden (ERE's)",
+          "q": "Hoe worden ERE's berekend?",
+          "diff": [
+            [
+              "eq",
+              "De NEa-formule is: ERE = levering [kWh] × aandeel hernieuwbaar × 183 [g/MJ] × 3,6 [MJ/kWh] / 1000. Voor netstroom geldt 50,5% hernieuwbaar (= ongeveer 0,33 ERE per kWh). Voor direct-geladen zonnestroom geldt 100% (= ongeveer 0,66 ERE per kWh, uitsluitend voor bedrijven, VvE's en overheden "
+            ],
+            [
+              "del",
+              "me"
+            ],
+            [
+              "ins",
+              "met"
+            ],
+            [
+              "eq",
+              " GvO's). Particulieren kunnen zonnepanelen niet apart meetellen.\nDe waarde van een ERE fluctueert\n\nKijk bij kennisbank: daar is een artikel over de waarde van de ERE."
+            ]
+          ]
+        },
+        {
+          "type": "changed",
+          "group": "Laadpaal, MID-meter en app",
+          "q": "Is mijn laadpaal geschikt voor de ERE-vergoeding?",
+          "diff": [
+            [
+              "eq",
+              "De NEa vereist een laadpaal met een geïntegreerde MID-gecertificeerde kWh-meter bij u thuis. Dat betekent: (1) de laadpaal staat op uw terrein, (2) de MID-meter zit in de laadpaal zelf (niet in de meterkast), (3) u mag elke daarvoor geschikte auto, vorkheftruck of vrachtwagen laden. Voor jachthavens mag ook walstroom voor schepen. Een overzicht van bekende MID-laadpalen staat onderaan onze laadpaal-pagina.\n"
+            ],
+            [
+              "del",
+              "INdien"
+            ],
+            [
+              "ins",
+              "Indien"
+            ],
+            [
+              "eq",
+              " uw laadpaal niet geschikt is dan kunt u gebruik maken van het Zeres-lader-programma."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "time": "2026-12-06 08:05",
       "changes": [
@@ -1004,5 +1110,5 @@
       "changes": []
     }
   ],
-  "last_checked": "2026-12-28 06:15"
+  "last_checked": "2026-12-29 06:15"
 }

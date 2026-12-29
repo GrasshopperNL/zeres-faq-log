@@ -1,7 +1,7 @@
 # Zeres FAQ
 
 Bron: https://www.zeres.nl/faq/  
-Opgehaald: 2026-12-06 08:05
+Opgehaald: 2026-12-29 06:15
 
 ## Uitbetaling 2026 (bijgewerkt op 3 december 2026)
 
@@ -34,9 +34,9 @@ Geen uitbetaling ontvangen? Dan voldoet u waarschijnlijk nog niet aan alle voorw
 
 Per kalenderjaar mag een huishouden niet meer kWh aan laadsessies laten inboeken dan daadwerkelijke stroomafname van het net in datzelfde jaar.
 
-Kortom: de ERE-vergoeding heeft een maximum van het totaal aantal kWh die in een periode is gekocht bij de energieleverancier.
+Kortom: de ERE-vergoeding (https://www.zeres.nl/kennisbank/ere-vergoeding-2026/) heeft een maximum van het totaal aantal kWh die in een periode is gekocht bij de energieleverancier.
 
-Voorbeeld: u betaald per jaar voor 3.000 kWh aan stroom.
+Voorbeeld: u betaalt per jaar voor 3.000 kWh aan stroom.
 Er kan dan niet meer dan 3.000 kWh aan laadstroom worden ingeboekt.
 
 De formulering van de NEa (zie de NEa website):
@@ -160,7 +160,7 @@ Ieder kwartaal. Wij betalen met terugwerkende kracht vanaf 1 januari 2026.
 
 ### Wat zijn de kosten bij Zeres?
 
-Particulieren hebben geen kosten. Zeres betaald de verplichte auditkosten als onderdeel van de commissie.
+Particulieren hebben geen kosten. Zeres betaalt de verplichte auditkosten als onderdeel van de commissie.
 
 Bedrijven en VvE's: betalen € 150,- exclusief btw per EAN per jaar voor de verplichte jaarlijkse audit tot 75.000 kWh. Erboven is het € 1.700,-per jaar. Indien er een on-site audit verplicht is (bijvoorbeeld bij zonnepanelen) door de verificateur van de NEa dan zijn de auditkosten € 1.900,- hoger.
 
@@ -182,7 +182,7 @@ ERE's (Emissie Reductie Eenheden) bestaan sinds 1 januari 2026 als opvolger van 
 
 ### Hoe worden ERE's berekend?
 
-De NEa-formule is: ERE = levering [kWh] × aandeel hernieuwbaar × 183 [g/MJ] × 3,6 [MJ/kWh] / 1000. Voor netstroom geldt 50,5% hernieuwbaar (= ongeveer 0,33 ERE per kWh). Voor direct-geladen zonnestroom geldt 100% (= ongeveer 0,66 ERE per kWh, uitsluitend voor bedrijven, VvE's en overheden me GvO's). Particulieren kunnen zonnepanelen niet apart meetellen.
+De NEa-formule is: ERE = levering [kWh] × aandeel hernieuwbaar × 183 [g/MJ] × 3,6 [MJ/kWh] / 1000. Voor netstroom geldt 50,5% hernieuwbaar (= ongeveer 0,33 ERE per kWh). Voor direct-geladen zonnestroom geldt 100% (= ongeveer 0,66 ERE per kWh, uitsluitend voor bedrijven, VvE's en overheden met GvO's). Particulieren kunnen zonnepanelen niet apart meetellen.
 De waarde van een ERE fluctueert
 
 Kijk bij kennisbank: daar is een artikel over de waarde van de ERE.
@@ -200,7 +200,7 @@ Nee. Alle hernieuwbare stroom komt in aanmerking voor ERE's, en reguliere stroom
 ### Is mijn laadpaal geschikt voor de ERE-vergoeding?
 
 De NEa vereist een laadpaal met een geïntegreerde MID-gecertificeerde kWh-meter bij u thuis. Dat betekent: (1) de laadpaal staat op uw terrein, (2) de MID-meter zit in de laadpaal zelf (niet in de meterkast), (3) u mag elke daarvoor geschikte auto, vorkheftruck of vrachtwagen laden. Voor jachthavens mag ook walstroom voor schepen. Een overzicht van bekende MID-laadpalen staat onderaan onze laadpaal-pagina.
-INdien uw laadpaal niet geschikt is dan kunt u gebruik maken van het Zeres-lader-programma.
+Indien uw laadpaal niet geschikt is dan kunt u gebruik maken van het Zeres-lader-programma.
 
 ### Is een MID-meter echt nodig?
 
