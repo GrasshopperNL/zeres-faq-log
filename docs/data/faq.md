@@ -1,7 +1,7 @@
 # Zeres FAQ
 
 Bron: https://www.zeres.nl/faq/  
-Opgehaald: 2026-12-29 06:15
+Opgehaald: 2027-01-01 06:15
 
 ## Uitbetaling 2026 (bijgewerkt op 3 december 2026)
 
@@ -89,6 +89,10 @@ Vraag en antwoord elektriciteit inboeken (Nederlandse Emissieautoriteit):
 https://www.emissieautoriteit.nl/regelgeving/hernieuwbare-energie-voor-vervoer-eres/inboeken-hernieuwbare-energie-vervoer/inboeken-elektriciteit/vraag-en-antwoord/elektriciteit-inboeken/elektriciteit-inboeken
 
 ## Aanmelden, volmacht en contract
+
+### Kan ik me nog aanmelden voor 2026?
+
+Ja dat kan, tot 1 februari 2027 kunnen wij u nog registreren en alle laadstroom van 2026 inboeken.
 
 ### Waaraan moet ik voldoen om in aanmerking te komen voor een ERE-vergoeding?
 

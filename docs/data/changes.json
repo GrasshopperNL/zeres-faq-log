@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2027-01-01",
+      "time": "2027-01-01 06:15",
+      "changes": [
+        {
+          "type": "added",
+          "group": "Aanmelden, volmacht en contract",
+          "q": "Kan ik me nog aanmelden voor 2026?",
+          "a": "Ja dat kan, tot 1 februari 2027 kunnen wij u nog registreren en alle laadstroom van 2026 inboeken."
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "time": "2026-12-29 06:15",
       "changes": [
@@ -1110,5 +1122,5 @@
       "changes": []
     }
   ],
-  "last_checked": "2026-12-31 06:15"
+  "last_checked": "2027-01-01 06:15"
 }

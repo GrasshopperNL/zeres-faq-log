@@ -1,6 +1,6 @@
 {
   "source": "https://www.zeres.nl/faq/",
-  "fetched": "2026-12-29 06:15",
+  "fetched": "2027-01-01 06:15",
   "groups": [
     {
       "title": "Uitbetaling 2026 (bijgewerkt op 3 december 2026)",
@@ -42,6 +42,10 @@
     {
       "title": "Aanmelden, volmacht en contract",
       "items": [
+        {
+          "q": "Kan ik me nog aanmelden voor 2026?",
+          "a": "Ja dat kan, tot 1 februari 2027 kunnen wij u nog registreren en alle laadstroom van 2026 inboeken."
+        },
         {
           "q": "Waaraan moet ik voldoen om in aanmerking te komen voor een ERE-vergoeding?",
           "a": "Toezichthouder NEa controleert streng en heeft de vereisten aangescherpt. Het is dus belangrijk dat alles goed is ingevuld in de portal:\n\nParticulieren:\n• U moet vanaf 1 januari (per kalenderjaar) eigenaar van de netaansluiting voor elektriciteit (EAN) op uw huisadres zijn (de naam, EAN nummer en adres moeten op de energiefactuur staan ter verificatie.\n• Uw laadpaal moet voorzien zijn van een geïntegreerde MID-gecertificeerde kWh-meter.\n• U geeft Zeres een volmacht voor inboeking van uw laadstroom bij de NEa en voor verhandeling van de ERE’s.\n• U verstrekt een kopie van de jaarfactuur van uw energiebedrijf bij documentatie in de portal.\n• U maakt een foto van de laadpaal met de de functie ervoor in de Zeres-App. (geen reguliere foto uploaden, het kan alleen via de functie in de Zeres-App) Die legt automatisch de exact locatie vast. Hiermee bewijst u dat de laadpaal daadwerkelijk op uw terrein staat.\n\nVoor meer details over de NEa en de vereisten::\nhttps://www.emissieautoriteit.nl/regelgeving/hernieuwbare-energie-voor-vervoer-eres/inboeken-hernieuwbare-energie-vervoer/inboeken-elektriciteit"
